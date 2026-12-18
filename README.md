@@ -31,4 +31,4 @@ Not a prompt collection and not an agent framework. It is a way of working: smal
 MIT: use it, change it, share it.
 
 ---
-Want this set up for you? I do it as a fixed-price service: [Upwork Project Catalog](UPWORK_CATALOG_LINK)
+Want this set up for you? Open an issue on this repo or contact me; I do it as a fixed-price service.
